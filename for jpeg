@@ -1,7 +1,7 @@
 from ultralytics import YOLO
 
 model = YOLO("yolov8m-oiv7.pt")  # se descarca automat prima data
-rezultat = model("poza.jpeg", conf=0.1)[0]
+rezultat = model("photo.jpeg", conf=0.1)[0]
 
 for obiect in rezultat.boxes:
     nume = model.names[int(obiect.cls)]
