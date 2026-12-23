@@ -1,0 +1,6 @@
+
+from ultralytics import YOLO
+
+model = YOLO("yolov8m-oiv7.pt")  # se descarca automat prima data
+for _ in model.predict(source=0, show=True, stream=True, conf=0.25):
+    pass
